@@ -3,6 +3,20 @@
 
 Chubb Sentinel is a full-stack machine learning application built as a proof-of-concept for Chubb. It serves as an end-to-end retention platform that predicts which auto insurance customers are at risk of churning, explains the reasons behind the risk, and prescribes AI-powered actions to help retain them.
 
+## 🏗️ System Architecture
+
+Chubb Sentinel follows a modular architecture that connects machine learning, explainable AI, and generative AI to deliver an end-to-end customer retention solution.
+
+The architecture consists of an offline data and model training pipeline, a Streamlit-based application, customer insight pages, and AI-powered retention tools.
+
+<p align="center">
+  <img src="diagram.png" alt="Chubb Sentinel System Architecture" width="100%">
+</p>
+
+<p align="center">
+  <em>End-to-end architecture of the Chubb Sentinel customer churn and retention platform.</em>
+</p>
+
 ### Setup and Installation
 Follow these steps to run the project locally.
 
